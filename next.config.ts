@@ -8,6 +8,9 @@ const nextConfig: NextConfig = {
   /* config options here */
   output: "export",
   basePath,
+  // /CGH.html と /CGH/ ディレクトリが並ぶと GitHub Pages で /CGH がディレクトリ扱いになり 404 になり得るため、
+  // 各ページを <path>/index.html として出力する
+  trailingSlash: true,
   images: {
     unoptimized: true,
   },
