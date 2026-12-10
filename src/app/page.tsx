@@ -10,6 +10,9 @@ export default function Home() {
       <h3 className="mt-4 text-lg sm:text-2xl">
         小品ながら <strong className="font-bold">アツい</strong> Peakys のツールたち
       </h3>
+      <p className="mt-8">
+        静的 Web サイトなので、データのやり取りはローカルで完結します。
+      </p>
       <p className="mt-8 text-base leading-relaxed sm:text-lg">
         注意: めっちゃバイブコーディングです。
         <br />
