@@ -1,10 +1,6 @@
-import type { Metadata } from "next";
 import SubmitZipForm from "./submit-zip-form";
 
-export const metadata: Metadata = {
-  title: "提出用 ZIP 作成",
-  description: "ファイルやフォルダを選んで、提出用の ZIP ファイルを作成します。",
-};
+export { metadata } from "./meta";
 
 export default function SubmitZipPage() {
   return (
